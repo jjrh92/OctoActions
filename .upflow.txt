@@ -89,3 +89,4 @@ GreenLight 20 - Thu Dec 31 13:25:47 UTC 2026
 GreenLight 21 - Thu Dec 31 13:25:49 UTC 2026
 GreenLight 22 - Thu Dec 31 13:25:50 UTC 2026
 GreenLight 1 - Fri Jan  1 13:54:35 UTC 2027
+GreenLight 2 - Fri Jan  1 13:54:36 UTC 2027
